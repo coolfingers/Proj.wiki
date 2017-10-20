@@ -1,0 +1,127 @@
+Objetivos e Resultaods Esperados
+
+Pretende-se com este trabalho estudar a os mecanismos mais comuns que levam à perda de dados nas organizações, os intervenientes, ou seja quem contribui, e alguns dos mecanismos que levam à perda (ou “exfiltração”) de informação numa organização.
+O desconhecimento, a falta de sensibilização, negligência, falta de medidas de controlo (políticas) ou atos criminosos tornam fácil, muitas vezes, a perda de informação das organizações que, não menos vezes, não têm como os recuperar. Com a implementação do novo Regulamento Geral de Proteção de Dados (R.G.P.D.) a 25 de Maio de 2018, dependendo do tipo de dados roubados (ou “exfiltrados”), além da perda dessa informação, poderá haver lugar a coimas que ascendem a 20 M€ ou 4% do total global de faturação do ano transato.
+É igualmente objetivo deste trabalho, identificar e elaborar um conjunto de políticas que permitam reduzir o risco e mitigar os riscos identificados.
+Uma lista prévia e não exaustiva de mecanismos e técnicas usadas para roubo ou “exfiltração” de dados, é:
+- Utilização de serviços Cloud (email, armazenamento online);
+- Utilização de VPN sem políticas bem definidas, limitadas e monitorizadas;
+- Possibilidade de “Bring Your Own Device” sem políticas de gestão de dispositivos e/ou controlo de acessos;
+- Exfiltração de dados através de Remote Access Trojan (RAT);
+- Ransomware;
+- Roubo de Identidade / Spear-phishing;
+- Exfiltração via DNS (Tunneling, DNSMessenger, etc)
+- UDP Port Knocking;
+
+
+Plano de Trabalho
+
+- Análise de literatura de Cibersegurança e Ciberdefesa sob o ponto de vista do proprietário de dados,
+detentor de Propriedade Intelectual, ou informação da Organização.
+- Identificar riscos inerentes à necessidade de proteção de dados; dados em trânsito e dados em repouso;
+- Complementar a identificação de riscos com explicação técnica e paralelismo com situações reais e/ou
+vulnerabilidades conhecidas para fundamentação e esclarecimento;
+- Elaboração de políticas de controlo e mitigação dos riscos identificados;
+- Redação e revisão do relatório.
+- Outros aspetos considerados relevantes durante a realização do trabalho.
+
+#############################################################################
+
+
+A problemática da extração de dados organizacionais
+Atores, motivações técnicas e soluções
+
+
+
+Resumo
+Nos dias que correm, a Humanidade vive cada vez mais em função da informação. Informação esta que deriva de dados (forma mais elementar de infrmação), que todos produzimos propositadamente ou não a cada momento.
+
+
+
+Introdução
+
+
+
+
+
+1. Atores
+
+
+
+2. Motivações
+
+
+
+3. Técnicas
+
+
+
+4. Soluções
+
+
+
+Think Like an Attacker and Improve Your Defensive Strategy
+(Fonte: https://www.cyberark.com/blog/category/security-and-risk/)
+
+# Como é que as organizações testam os sistemas internos e externos de forma a prevenir ataques reais? 
+A análise a ataques ocorridos em sistemas reais permite deduzir que as equipas de intrusão (Red Team) trabalham normalmente com objetivos definidos como o roubo de propriedade intelectual ou informação financeira.
+Normalmente os testes de intrusão focam-se na pesquisa de vulnerabilidades tais como sistemas desatualizados na rede. Sendo esta uma vulnerabilidade importante a identificar, os atacantes mais avançados não agem normalmente desta forma.
+Por norma as 
+
+
+
+Practices that Make Your Organization Vulnerable to Cyber Attacks
+https://www.cyberark.com/blog/13264-2/
+
+
+O desenvolvimento tecnológico tem vindo a colocar uma grande pressão nas organizações e na sociedade em geral do século XXI. 
+A interligação de pessoas e organizações, a dependência de sistemas críticos ou a falta de capacitação das pessoas têm vindo a aumentar exponencialmente  questões de segurança , que cresce a cada dia que passa e a cada nova aplicação e/ou funcionalidade tecnológica.
+Na prática, muitos Chief Information Officer (CIO) e líderes de Tecnologias de Informação sénior ainda não estão devidamente enquadrados relativamente às necessida de desenvolvimento funções de segurança necessárias a curto e médio prazo.
+
+(Fonte: https://www.information-management.com/opinion/5-things-organizations-do-that-makes-data-more-vulnerable)
+Dado o crescente número e completidade de problemas de segurança que as organizações enfrentam hoje em dia é difícil que haja um dia em que a segurança venha a ser fácil.
+No entanto há muitas organizações que estão a fazer com que seja mais difícil para a próprias protegerem-se contra ciber-ataues.
+
+- por norma existem controlos de acesso ao nível individual de cada aplicação, no entanto se este controlos não estiverem integrados ao longo do ciclo de integração de dados, correm o risco de abrir grandes buracos de segurança.
+a capacidade de facultar governança com significado é profundamente reduzida e o ciclo de gestão de meta informação é difícil de abordar, gerir e manter.
+
+- Uma grande parte do investimento feito em cibersegurança tem como objetivo impedir os atacantes de passar o perímetros, a rede, o computador
+
+
+
+O primeiro passo é sem dúvida aumentar a sensibilização, principalente de elementos com capacidade de decisão para que as medidas possam ser implementadas. Há diversas entidades que tentam fomentar o desenvolvimento e aplicação de medidas que permitam aumentar o nível de segurança de organizações e empresas.
+Há várias fontes potenciais de informação válidas no que respeita à melhoria das capacidades de ciberdefesa de organizações e particulares.
+Um bom exemplo é a publicação da SANS onde são descritos 20 controlos essenciais para a segurança da informação que permitem uma redução drástica do risco.
+
+Admitindo que estes 20 controlos de segurança da informação possam ser demasiado auspiciosos para uma grande parte das pequenas e médias empresas, a implementação dos primeiros 5 controlos 
+podem ser suficientes para reduzir cerca de 85% das ciber vulnerabilidades.
+
+
+(Fonte: https://www.cisecurity.org/controls/)
+
+1. Registo de dispositivos autorizados e não autorizados
+2. Registo de software autorizado e nao autorizado
+3. Configurações seguras de hardware e software
+4. Avaliação contínua de vulnerabilidades e correção de software 
+5. Controlo da utilização de privilégios administrativos
+
+6. Monitorização, análise e Manutenção de registos de auditoria (Logs)
+7. Proteção de email e navegador de Internet
+8. Defesa contra malware
+9. Controlo e limitação de portas de rede
+10. Capacidade de recuperação de dados
+11. Condifuração segura de dispositivos de rede.
+12. Defesa perimétrica
+13. Proteção de dados
+14. Acesso controlado apenas à informação necessária
+15. Controlo de acesso a redes sem fios
+16. Monitorização e controlo de contas
+17. Avaliação de capacidades de segurança e desenvolvimento de treino adequado para suprir lacunas
+18. Segurança de Aplicações de Software
+19. Gestão e Resposta a Incidentes
+20. Testes de intrusão e exercícios de Red Team
+
+
+
+
+

@@ -64,6 +64,7 @@ Cada vez mais constatamos que as pessoas dão mais atenção aos benefícios pro
 	A solução tem que ser global, da sociedade como um todo, desde logo partindo dos estados com legislação e fiscalização adequada, nas pequenas e grandes empresas, da inclusão de formação adequada a cada nível de ensino desde os primeiros anos de escolaridade às universidades. 
 	O maior problema é continuar a fomentar a apatia, o pensar que é um problema “dos outros”. A maior ameaça não é este ou aquele potencial atacante, seja ele um estado inimigo ou uma empresa concorrente. A maior ameaça é qualquer um que escolhe nada fazer porque considera que não um problema significativamente importante para resolver. Muitas organizações estão cientes das vulnerabilidades do seu modelo de negócio, dos seus sistemas, dos seus parceiros, etc. e mesmo conhecendo-os, nada fazem para as minimizar. Em certos casos será uma questão de falta de responsabilidade, noutros no entanto, é a questão da baixa probabilidade de virem a ser penalizados criminalmente pelo estado, clientes ou fornecedores juntamente com o facto das apólices poderem ter um custo substancialmente reduzido que justifique uma atitude que defenda a cibersegurança.
 
+(Fonte: http://www.chicagotribune.com/bluesky/originals/ct-bsi-cwi-cybersecurity-20171019-story.html?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B8w7FSi1PRDSOeSe7OPN9%2Fg%3D%3D)
 
 
 Introdução

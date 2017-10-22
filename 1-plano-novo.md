@@ -1,8 +1,13 @@
-Objetivos e Resultaods Esperados
+Objetivos e Resultados Esperados
 
-Pretende-se com este trabalho estudar a os mecanismos mais comuns que levam à perda de dados nas organizações, os intervenientes, ou seja quem contribui, e alguns dos mecanismos que levam à perda (ou “exfiltração”) de informação numa organização.
-O desconhecimento, a falta de sensibilização, negligência, falta de medidas de controlo (políticas) ou atos criminosos tornam fácil, muitas vezes, a perda de informação das organizações que, não menos vezes, não têm como os recuperar. Com a implementação do novo Regulamento Geral de Proteção de Dados (R.G.P.D.) a 25 de Maio de 2018, dependendo do tipo de dados roubados (ou “exfiltrados”), além da perda dessa informação, poderá haver lugar a coimas que ascendem a 20 M€ ou 4% do total global de faturação do ano transato.
+Pretende-se com este trabalho estudar a os mecanismos mais comuns que levam à perda de dados nas organizações, os intervenientes, ou seja quem contribui para que tal aconteça, e alguns dos mecanismos que levam à perda (ou “exfiltração”) de informação numa organização.
+
+O desconhecimento, a falta de sensibilização, negligência, falta de medidas de controlo (políticas) ou atos criminosos tornam fácil, muitas vezes, a perda de informação das organizações que, não menos vezes, não têm como os recuperar. 
+
+Com a implementação do novo Regulamento Geral de Proteção de Dados (R.G.P.D.) a 25 de Maio de 2018, dependendo do tipo de dados roubados (ou “exfiltrados”), além da perda dessa informação, poderá haver lugar a coimas que ascendem a 20 M€ ou 4% do total global de faturação do ano transato.
+
 É igualmente objetivo deste trabalho, identificar e elaborar um conjunto de políticas que permitam reduzir o risco e mitigar os riscos identificados.
+
 Uma lista prévia e não exaustiva de mecanismos e técnicas usadas para roubo ou “exfiltração” de dados, é:
 - Utilização de serviços Cloud (email, armazenamento online);
 - Utilização de VPN sem políticas bem definidas, limitadas e monitorizadas;
@@ -32,9 +37,32 @@ A problemática da extração de dados organizacionais
 Atores, motivações técnicas e soluções
 
 
+estudar a os mecanismos mais comuns que levam à perda de dados nas organizações, os intervenientes, ou seja quem contribui para que tal aconteça, e alguns dos mecanismos que levam à perda (ou “exfiltração”) de informação numa organização.
+
+O desconhecimento, a falta de sensibilização, negligência, falta de medidas de controlo (políticas) ou atos criminosos tornam fácil, muitas vezes, a perda de informação das organizações que, não menos vezes, não têm como os recuperar.
+
+É igualmente objetivo deste trabalho, identificar e elaborar um conjunto de políticas que permitam reduzir o risco e mitigar os riscos identificados.
+
+
+Uma lista prévia e não exaustiva de mecanismos e técnicas usadas para roubo ou “exfiltração” de dados, é:
+- Utilização de serviços Cloud (email, armazenamento online);
+- Utilização de VPN sem políticas bem definidas, limitadas e monitorizadas;
+- Possibilidade de “Bring Your Own Device” sem políticas de gestão de dispositivos e/ou controlo de acessos;
+- Exfiltração de dados através de Remote Access Trojan (RAT);
+- Ransomware;
+- Roubo de Identidade / Spear-phishing;
+- Exfiltração via DNS (Tunneling, DNSMessenger, etc)
+- UDP Port Knocking;
+
+
 
 Resumo
-Nos dias que correm, a Humanidade vive cada vez mais em função da informação. Informação esta que deriva de dados (forma mais elementar de infrmação), que todos produzimos propositadamente ou não a cada momento.
+Cada vez mais constatamos que as pessoas dão mais atenção aos benefícios provenientes das novas  tecnologias do que aos problemas que potencialmente acarretam. Em parte, a população não está capacitada para dar a devida atenção aos problemas que advêm das novas tecnologias, por outro lado a idéia de que “a minha informação” não tem qualquer interesse para quem quer que seja e por último, pelo facto das consequências serem toleráveis o suficiente para mudar a mentalidade e o comportamento da sociedade sobre esta temática.
+
+	A nossa dependência da tecnologia, a sede de informação, em qualquer lugar, de tudo o que seja possível desde os nossos hábitos (deslocações, alimentação) ou comportamentos (atividade, descanso, etc.), atividades ou o estado da nossa habitação (monitorização, alarmistica, etc.), a par com os mecanismos de interligação de “tudo isto” tem vindo a crescer muito mais rapidamente do que a nossa capacidade de as proteger e usar de forma segura. Já não nos podemos questionar se, mas sim quão mau será quando ocorrer uma violação de segurança ou roubo de informação?
+
+	A solução tem que ser global, da sociedade como um todo, desde logo partindo dos estados com legislação e fiscalização adequada, nas pequenas e grandes empresas, da inclusão de formação adequada a cada nível de ensino desde os primeiros anos de escolaridade às universidades. 
+	O maior problema é continuar a fomentar a apatia, o pensar que é um problema “dos outros”. A maior ameaça não é este ou aquele potencial atacante, seja ele um estado inimigo ou uma empresa concorrente. A maior ameaça é qualquer um que escolhe nada fazer porque considera que não um problema significativamente importante para resolver. Muitas organizações estão cientes das vulnerabilidades do seu modelo de negócio, dos seus sistemas, dos seus parceiros, etc. e mesmo conhecendo-os, nada fazem para as minimizar. Em certos casos será uma questão de falta de responsabilidade, noutros no entanto, é a questão da baixa probabilidade de virem a ser penalizados criminalmente pelo estado, clientes ou fornecedores juntamente com o facto das apólices poderem ter um custo substancialmente reduzido que justifique uma atitude que defenda a cibersegurança.
 
 
 

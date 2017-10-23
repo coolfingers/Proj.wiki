@@ -69,6 +69,9 @@ Cada vez mais constatamos que as pessoas dão mais atenção aos benefícios pro
 
 Introdução
 
+Para a sociedade digital e em rede em que vivemos, a definição de segurança da informação deveria ser ensinada desde o momento em que se aprende a ler e escrever.
+Embora com os últimos avanços tecnológicos o problema tenha ganho outra dimensão, na verdade, os antigos egípcios já usavam códigos e cifras entre os hieróglifos, com vista a manter mensagens privadas dos olhos alheios. Na verdade, a segurança da informação é conseguida quando se garante a Confidencialidade, Integridade e a Disponibilidade da mesma. Se bem refletirmos, caso alguma destas três propriedades seja posta em causa, a informação deixa de estar segura. 
+
 
 
 

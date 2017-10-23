@@ -75,9 +75,40 @@ Introdução
 
 1. Atores
 
+A identificação de potenciais interessados em prepeterar um qualquer ataque a sistemas e tecnologias de informação 
+No que respeita à identificação de potenciais ameaças a uma organização podemos definir dois grandes grupos: atores internos e atores externos.
+Como atores internos, assumem-se noralmente os colaboradores da própria organização ou parceiros que, de alguma forma, têm acesso autorizado a partir
+do seu interior. "Do interior" entende-se que é um acesso feito a partir da área física interna da organização, quer através de acesso lógico a 
+processos ou sistemas da organização apenas acesíveis a colaboradores ou parceiros com acesso autrizado à mesma.
+
+Os atores externos são potenciais atacantes sem acesso direto aos recursos internos da organização (quer físico quer lógico) que, de uma posição física 
+externa tentam chegar aos recursos internos.
+
+Quando se coloca a necessidade de segurança em relação a deteminado recurso, o primeiro aspeto a endereçar e garantir deve ser sempre a segurança física.
+A segurança física é o primeiro e mais importante nível de segurança a garantir. Sem segurança física não é possível esperar que nenhum tipo de segurança
+lógica a possa substituir. 
+
+Partindo deste princípio é fácil perceber que, internamente, é possível chegar ao objetivo de uma forma facilitada. Não só o acesso físico a recursos
+fica mais facilitado como estão à partida garantidos pelo menos alguns acessos lógicos aos sistemas da organização, salas ou serviços disponibilizados internamente.
+
+Se é verdade que, a partir do exterior da organização o acesso é, normalmente mais difícil, é muito comum verificar que recorrendo a diversas técnicas e 
+metodologias, os atacantes tentam (normalmente com sucesso) ultrapassar os limites e proteções que os separam da sua posição externa, para o interior
+da organização. Quando com sucesso, esta estratégia permite aceder aos recrusos pretendidos como estando no interior da empresa ou sendo tratado como um recurso da empresa.
+
+Esta estratégia permite ultrapassar as dificuldades não só técnicas como de exploração de vulnerabilidades eventualmente existentes nos sistemas de proteção 
+do perímetro da organização.
+Por outro lado a própria definição de perímetrode perímetro mudou substancialmente nos últimos anos. Com a proliferação das políticas Bring Your Own Device (BYOD) e o acesso
+a recursos disponíveis a partir de qualquer localização na Interneta partir de 
+a rede organizacional 
+
+(Fonte: https://digitalguardian.com/blog/insider-outsider-data-security-threats)
 
 
 2. Motivações
+Roubo ou interção de informação financeira com vista a intercetar pagamentos entre cliente/fornecedor em benefício dos atacantes;
+Roubo de prorpiedade intelectual:
+roubo de informações de negócio (carteira de clientes, tecnologia,
+degredação da imagem da organização (disrupção da produção de bens ou possibilidade de operação normal de serviços prestados)
 
 
 

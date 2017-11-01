@@ -70,7 +70,7 @@ Durante o dia de trabalho, podem permanecer disponíveis, desde que os guardem d
 
 
 Segurança E-Mail
-Informação estritamente confidencial (C-SC3) tem que ser enviada encriptada dentro do Grupo Bosch. Informação confidencial (C-SC2) e estritamente confidencial (C-SC3) tem que ser enviada encriptada quando enviada para fora do Grupo Bosch Bosch.
+Informação estritamente confidencial (C-SC3) tem que ser enviada encriptada dentro da Organização. Informação confidencial (C-SC2) e estritamente confidencial (C-SC3) tem que ser enviada encriptada quando enviada para fora da Organização.
 Isto significa que quando enviamos um e-mail com informação confidencial, a uma entidade externa, devemos encriptar a informação enviada. Podemos verificar o status do e-mail através do link na página da intranet. Assim que inserir o endereço de e-mail externo no formulário, será informado se é seguro ou não enviar esse e-mail.
 
 Se a encriptação for necessária, deve colocar os seus ficheiros confidenciais num estado encriptado (ex.: 7Zip, Ad Hoc Data Exchange, Doc Exchange) antes de o enviar. Caso tenha que partilhar a password definida com o parceiro externo, faça-o apenas por telefone.

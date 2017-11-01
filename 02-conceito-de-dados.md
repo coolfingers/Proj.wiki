@@ -40,11 +40,11 @@ Em caso de dúvida deve sempre ser consultado a chefia direta ou o Data Security
 ################
 
 Em seguida, alguns exemplos de dados empresariais e quem pode visualizá-los:
-C-SC0 representa informação pública, isto é, documentos desta classe podem ser vistos por pessoas dentro e fora da Bosch.
-Exemplo: www.bosch.com, documentos divulgados ao público
+C-SC0 representa informação pública, isto é, documentos desta classe podem ser vistos por pessoas dentro e fora da organização.
+Exemplo: www.organização.com, documentos divulgados ao público
 
-C-SC1 é direcionado a colaboradores Bosch, e como tal, documentos desta classe devem permanecer internos.
-Exemplos: Diretivas e guidelines Bosch, relatórios de vendas, intranet (https://inside.bosch.com/irj/portal)
+C-SC1 é direcionado a colaboradores da organização, e como tal, documentos desta classe devem permanecer internos.
+Exemplos: Diretivas e documentos-guia da organização, relatórios de vendas, intranet (https://intranet.organização.pt)
 
 C-SC2 constitui a maior parte das suas informações proprietárias. Isto é, para grupos especificos, como equipas de projetos ou departamentos.
 Exemplos: Documentos de projeto, desenhos de engenharia, citações, dados de pessoal e código de software
@@ -71,7 +71,7 @@ Durante o dia de trabalho, podem permanecer disponíveis, desde que os guardem d
 
 Segurança E-Mail
 Informação estritamente confidencial (C-SC3) tem que ser enviada encriptada dentro do Grupo Bosch. Informação confidencial (C-SC2) e estritamente confidencial (C-SC3) tem que ser enviada encriptada quando enviada para fora do Grupo Bosch Bosch.
-Isto significa que quando enviamos um e-mail com informação confidencial, a uma entidade externa, devemos encriptar a informação enviada. Podemos verificar o status do e-mail através do link https://fr2vm002.de.bosch.com/Contact/en. Assim que inserir o endereço de e-mail externo no formulário, será informado se é seguro ou não enviar esse e-mail.
+Isto significa que quando enviamos um e-mail com informação confidencial, a uma entidade externa, devemos encriptar a informação enviada. Podemos verificar o status do e-mail através do link na página da intranet. Assim que inserir o endereço de e-mail externo no formulário, será informado se é seguro ou não enviar esse e-mail.
 
 Se a encriptação for necessária, deve colocar os seus ficheiros confidenciais num estado encriptado (ex.: 7Zip, Ad Hoc Data Exchange, Doc Exchange) antes de o enviar. Caso tenha que partilhar a password definida com o parceiro externo, faça-o apenas por telefone.
 
@@ -80,8 +80,5 @@ A destruição segura de informação de classe C-SC2 e C-SC3 tem que ser execut
 Entenda que as opções para destruir ficheiros em formato digital são limitadas, pelo que teremos que seguir as melhores práticas possíveis. Se tiver um programa no seu computador que permita a destruição segura por favor use-o. Caso contrário, certifique-se que seu recycle bin está vazio frequentemente. Adicionalmente, se selecionar um ficheiro a apagar e clicar [Shift + Delete] simultaneamente, estará a apagar o ficheiro permanentemente, sem o enviar para o recycle bin.
 
 Para documentos em formato papel, use uma trituradora de papel. Certifique-se que o documento é efetivamente destruído, antes de sair do local onde está a trituradora.
-
-Se quiser consultar o Data Concept do seu Departamento, peça ao seu DSP.         
-
 
 
